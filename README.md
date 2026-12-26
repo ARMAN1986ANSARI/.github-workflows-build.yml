@@ -12,3 +12,4 @@ jobs:
       - run: unzip -o GRADEME.zip && gradle -p GRADEME assembleRelease
       - uses: actions/upload-artifact@v4
         with: { name: GRADEME-apk, path: GRADEME/app/build/outputs/apk/release/*.apk }
+        
